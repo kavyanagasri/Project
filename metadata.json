@@ -1,0 +1,8 @@
+{
+  "name": "DocIntel Pro - AI Document Intelligence System",
+  "description": "A comprehensive GenAI-powered platform for intelligent document processing, RAG-based querying, automated summarization, and enterprise-grade analytics.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
